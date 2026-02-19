@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <link rel="stylesheet" href="css/jquery.dialogsheet.css" />
+    <link rel="stylesheet" href="css/smoothness/jquery-ui-1.8.23.css" />        
+    <link rel="stylesheet" href="css/bookwidgets.css" />
+    <link rel="stylesheet" href="css/bwicons.css" />
+    <link rel="stylesheet" href="css/hangman.css" />
+    <link rel="stylesheet" href="js/Hangman.css" />
+
+    <script type="text/javascript" src="js/jquery-1.8.min.js"></script>
+    <script type="text/javascript" src="js/jquery.dialogsheet.js"></script>
+    <script type="text/javascript" src="js/hammer.min.js"></script>
+    <script type="text/javascript" src="js/jquery.hammer.min.js"></script>
+
+    <script type="text/javascript" src="js/vendor.js"></script>
+    <script type="text/javascript" src="js/Hangman.js"></script>
+</head>
+<body class="bw-use-border-when-wide">
+    <div id="bottom-container">
+      <div id="centercontainer">      	
+        <div id="leftcontainer">
+        <div id="leftdesktop">
+					<svg version="1.1" class="smiley" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="100px" height="100px" viewBox="0 0 300 300">
+						<circle class="face" fill="#FFFFFF" stroke="#000000" stroke-width="12" stroke-miterlimit="10" cx="150" cy="147.737" r="136.404"/>
+						<circle class="eye" cx="89.562" cy="124.333" r="16.228"/>
+						<circle class="eye" cx="209.562" cy="124.333" r="16.228"/>
+						<path class="mouth" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-miterlimit="10" d="M79.788,173.391 c42.105,48.245,97.808,47.807,138.597,0"/>
+					</svg>
+              <div id="ok" class="counter ok">0</div>
+         </div>
+              <div id="leftmobile" class="bw-centering-container">
+              <svg version="1.1" class="smiley bw-centered" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="100px" height="100px" viewBox="0 0 300 300">
+						<circle class="face" fill="#FFFFFF" stroke="#000000" stroke-width="12" stroke-miterlimit="10" cx="150" cy="147.737" r="136.404"/>
+						<circle class="eye" cx="89.562" cy="124.333" r="16.228"/>
+						<circle class="eye" cx="209.562" cy="124.333" r="16.228"/>
+						<path class="mouth" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-miterlimit="10" d="M79.788,173.391 c42.105,48.245,97.808,47.807,138.597,0"/>
+					</svg>
+              <div id="ok" class="counter ok bw-centered">0</div>
+              <svg version="1.1" class="smiley bw-centered" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="100px" height="100px" viewBox="0 0 300 300">
+						<circle class="face" fill="#FFFFFF" stroke="#000000" stroke-width="12" stroke-miterlimit="10" cx="150" cy="147.737" r="136.404"/>
+						<circle class="eye" cx="89.562" cy="124.333" r="16.228"/>
+						<circle class="eye" cx="209.562" cy="124.333" r="16.228"/>
+						<path class="mouth" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-miterlimit="10" d="M218.385,209.41 c-42.105-48.245-97.808-47.807-138.597,0"/>
+					</svg>
+              <div id="nok" class="nok counter bw-centered">0</div>
+              </div>
+
+        </div>
+        <div id="middlecontainer" class="bw-centering-container">
+          <div id="drawing-wrapper" class="bw-centered">
+            <div id="drawing-size">
+            </div>
+            <div id="drawing-ghost">
+            <svg viewBox="0 0 360 360">
+              <path class="line" d="M 30 350 t 50 -50 t 200 50"  stroke-width="15" fill="none" ></path>
+              <path class="line" d="M 130 280 t 10 -100 t -10 -170"  stroke-width="15" fill="none" ></path>
+              <path class="line" d="M 120 20 t 50 5 t 140 -5"  stroke-width="15" fill="none" ></path>
+              <path class="line" d="M 280 20 t 2 20 t -2 40"  stroke-width="15" fill="none" ></path>
+              <path class="line" d="M 250 92 t 4 -12 t 6 -10 t 20 0 t 30 30 t -30 30  t -30 -40"  stroke-width="15" fill="none" ></path>            
+              <path class="line" d="M 280 130 t 2 50 t -4 60"  stroke-width="15" fill="none" ></path>         
+              <path class="line" d="M 280 150 t -20 20 t -25 20"  stroke-width="15" fill="none" ></path>         
+              <path class="line" d="M 280 150 t 20 25 t 25 15"  stroke-width="15" fill="none" ></path>           
+              <path class="line" d="M 280 230 t -22 20 t -23 20"  stroke-width="15" fill="none" ></path>         
+              <path class="line" d="M 280 230 t 21 20 t 24 20"  stroke-width="15" fill="none" ></path>           
+            </svg>
+            </div>
+            <div id="drawing">
+            <svg viewBox="0 0 360 360">
+              <path id="line0" class="line hidden" d="M 30 350 t 50 -50 t 200 50"  stroke-width="15" fill="none" ></path>
+              <path id="line1" class="line hidden" d="M 130 280 t 10 -100 t -10 -170"  stroke-width="15" fill="none" ></path>
+              <path id="line2" class="line hidden" d="M 120 20 t 50 5 t 140 -5"  stroke-width="15" fill="none" ></path>
+              <path id="line3" class="line hidden" d="M 280 20 t 2 20 t -2 40"  stroke-width="15" fill="none" ></path>
+              <path id="line4" class="line hidden" d="M 250 92 t 4 -12 t 6 -10 t 20 0 t 30 30 t -30 30  t -30 -40"  stroke-width="15" fill="none" ></path>            
+              <path id="line5" class="line hidden" d="M 280 130 t 2 50 t -4 60"  stroke-width="15" fill="none" ></path>         
+              <path id="line6" class="line hidden" d="M 280 150 t -20 20 t -25 20"  stroke-width="15" fill="none" ></path>         
+              <path id="line7" class="line hidden" d="M 280 150 t 20 25 t 25 15"  stroke-width="15" fill="none" ></path>           
+              <path id="line8" class="line hidden" d="M 280 230 t -22 20 t -23 20"  stroke-width="15" fill="none" ></path>         
+              <path id="line9" class="line hidden" d="M 280 230 t 21 20 t 24 20"  stroke-width="15" fill="none" ></path>           
+            </svg>
+            </div>
+          </div>
+        </div>
+        <div id="rightcontainer">
+					<svg version="1.1" class="smiley" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="100px" height="100px" viewBox="0 0 300 300">
+						<circle class="face" fill="#FFFFFF" stroke="#000000" stroke-width="12" stroke-miterlimit="10" cx="150" cy="147.737" r="136.404"/>
+						<circle class="eye" cx="89.562" cy="124.333" r="16.228"/>
+						<circle class="eye" cx="209.562" cy="124.333" r="16.228"/>
+						<path class="mouth" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" stroke-miterlimit="10" d="M218.385,209.41 c-42.105-48.245-97.808-47.807-138.597,0"/>
+					</svg>
+              <div id="nok" class="nok counter">0</div>
+        </div>        
+      </div>
+      <div id="word"></div>
+      <div id="bottomcontainer" class="bw-centering-container">
+        <div id="alfabet-container" class="bw-centered">
+          <div id="letterline" class="letterline"></div>
+        </div>
+      </div>        
+      <div id="progressbar">
+      </div>
+      <div id="welldone">Well done !</div>
+      <div id="toobad">Too bad ...</div>
+      <div id="rewardContainer" class="hidden">
+        <div id="reward" >All done!</div>
+      </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,976 @@
+<Hangman>
+<label>3. NIVO - a</label>
+<about>{}</about>
+<widget_language>hr</widget_language>
+<resource_substitutions>[["$CREATE_RESOURCES","https://www.bookwidgets.com/create/api/resources"],[":","https://www.bookwidgets.com/a/generator-resources"],["$APPLICATION/Resources","https://www.bookwidgets.com/create/embedded-static-resources"],["$PUBLISHED_RESOURCES","https://storage.googleapis.com/widget.bookwidgets.com"]]</resource_substitutions>
+<title searchable="true">3. NIVO - a</title>
+<Words searchable="true" version="2">ISTIGFAR
+SURA EL-FIL
+EBREHA
+EL-ESMAUL-HUSNA
+TEVHID
+GAJB
+MEFATIHUL-GAJB
+KUFR
+KAFIR
+MUŠRIK
+EŠ-ŠIRKUL-EKBER
+MUNAFIK
+ESMAUL-DŽEMAL
+ESMAUL-DŽELAL
+ER-RAHMAN
+ER-RAHIM
+EL-MELIK
+EL-KUDDUS
+ES-SELAM
+EI-MU'MIN
+EL-MUHEJMIN
+EL-AZIZ
+EL-DŽEBBAR
+EL-MUTEKEBBIR
+EL-HALIK
+EL-BARI'
+EL-MUSAVVIR
+EL-GAFFAR
+EL-KAHHAR
+EL-VEHHAB
+ER-REZZAK
+EL-FETTAH
+EL-ALIM
+HARUT I MARUT
+PSALMI
+EVANĐELJE
+BRDO NUR
+MUSHAF
+HAFSA
+HIFZ
+UMMET
+FURKAN
+SIDK
+EMANET
+TEBLIG
+ISMET
+FETANET
+ADALET
+MUDŽIZA
+HISSIJJE
+AKLIJJE
+ISRA
+MIRADŽ
+SENETUL-HUZN
+MESDŽIDUL-HARAM
+MESDŽIDUL-AKSA
+KUDS
+SIDRETUL-MUNTEHA
+KABI-KAVSEJN
+DEDŽAL
+DABETUL-ERD
+MU'MIN
+JE'DŽUDŽ I ME'DŽUDŽ
+KABUR
+ŠEFA'AT
+ŠEHID
+MIZAN
+HAVD
+KEVSER
+SIRAT-ĆUPRIJA
+ZEKUM
+SURA EL-HUMEZEH
+TA'DILI-ERKAN
+MEKRUH
+ES-SUTRA
+SURA EL-'ASR
+MUHADŽIRI
+ENSARIJE
+SUNNETI-MUEKKEDE
+FARDI-KIFAJE
+FARDI-AJN
+ĆEFINI
+FIDJA
+KEFFARET
+REJJAN
+AŠURA
+MAHREM
+MIKAT
+HIDŽAB
+MUZDELIFA
+DŽEMRE
+MEKAMI-IBRAHIM
+SAFA I MERVA
+UMRA
+SURA ET-TEKASUR
+MUHADDIS
+SENED
+SAHIHUL-BUHARI
+SAHIHU MUSLIM</Words>
+<alphabet searchable="true">ABCČĆDĐEFGHIJKLMNOPRSŠTUVZŽ</alphabet>
+<caseagnostic>false</caseagnostic>
+<ignoreaccents>false</ignoreaccents>
+<image value="snowman">Snowman</image>
+<instructions_title searchable="true">UPUTSTVO</instructions_title>
+<instructions document="{&quot;children&quot;:[{&quot;type&quot;:&quot;paragraph&quot;,&quot;children&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;Odabirom slova pokušaj odgonetnuti tražene pojmove. &quot;,&quot;decoration&quot;:3,&quot;style&quot;:{&quot;color&quot;:&quot;#118c44&quot;}}],&quot;alignment&quot;:&quot;center&quot;,&quot;indent&quot;:0},{&quot;type&quot;:&quot;paragraph&quot;,&quot;children&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;Složena slova (dž, lj i nj) pisati kao zasebna (d i ž, l i j, n i j)&quot;,&quot;decoration&quot;:3,&quot;style&quot;:{&quot;color&quot;:&quot;#118c44&quot;}}],&quot;alignment&quot;:&quot;center&quot;,&quot;indent&quot;:0},{&quot;type&quot;:&quot;paragraph&quot;,&quot;children&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;Imaš pravo na devet pogrešaka&quot;,&quot;decoration&quot;:3,&quot;style&quot;:{&quot;color&quot;:&quot;#118c44&quot;}}],&quot;alignment&quot;:&quot;center&quot;,&quot;indent&quot;:0},{&quot;type&quot;:&quot;paragraph&quot;,&quot;children&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;(Pojmovi se pominju u prvom dijelu Ilmihala br 3)&quot;,&quot;decoration&quot;:3,&quot;style&quot;:{&quot;color&quot;:&quot;#118c44&quot;}}],&quot;alignment&quot;:&quot;center&quot;,&quot;indent&quot;:0}]}">
+<text searchable="true"/>
+<images/>
+</instructions>
+<allow_text_selection>true</allow_text_selection>
+<text_to_speech value="browser">Use browser text-to-speech</text_to_speech>
+<t2s_language_1 value="en_us">English (American)</t2s_language_1>
+<t2s_language_2 value="xxxx">None</t2s_language_2>
+<t2s_prefer_online_voices>false</t2s_prefer_online_voices>
+<uuid2>{ec452240-4a9d-11f0-a62a-87406ccac105}</uuid2>
+<save_answers>true</save_answers>
+<direction value="left-to-right">left-to-right</direction>
+<LocalizationMap>
+<localization>
+<phrase>Too bad ...</phrase>
+<translation>Šteta...</translation>
+</localization>
+<localization>
+<phrase>Well done !</phrase>
+<translation>Odlično!</translation>
+</localization>
+<localization>
+<phrase>All done!</phrase>
+<translation>Gotovo!</translation>
+</localization>
+<localization>
+<phrase>You found _COUNT_ out of _TOTAL_ words.</phrase>
+<translation>Našao/la si _COUNT_ od _TOTAL_ riječi.</translation>
+</localization>
+<localization>
+<phrase>Correct answers</phrase>
+<translation>Točni odgovori</translation>
+</localization>
+<localization>
+<phrase>Wrong answers</phrase>
+<translation>Pogrešni odgovori</translation>
+</localization>
+<localization>
+<phrase>Sign in failed</phrase>
+<translation>Neuspješna prijava</translation>
+</localization>
+<localization>
+<phrase>Retrying...</phrase>
+<translation>Ponovni pokušaj...</translation>
+</localization>
+<localization>
+<phrase>Reload</phrase>
+<translation>Ponovno učitaj</translation>
+</localization>
+<localization>
+<phrase>You're offline</phrase>
+<translation>Izvan mreže si</translation>
+</localization>
+<localization>
+<phrase>Your progress on this activity will be shared with your teacher.</phrase>
+<translation>Tvoj napredak u ovoj aktivnosti dijeli se s tvojim nastavnikom.</translation>
+</localization>
+<localization>
+<phrase>Your answers couldn't be loaded because the question changed</phrase>
+<translation>Vaši odgovori nisu mogli biti učitani jer se pitanje promijenilo</translation>
+</localization>
+<localization>
+<phrase>Some of your answers couldn't be loaded because the question changed</phrase>
+<translation>Neki od vaših odgovora nisu se mogli učitati jer se pitanje promijenilo</translation>
+</localization>
+<localization>
+<phrase>Play audio</phrase>
+<translation>Reproduciraj zvučni zapis</translation>
+</localization>
+<localization>
+<phrase>Audio player</phrase>
+<translation>Audio player</translation>
+</localization>
+<localization>
+<phrase>play</phrase>
+<translation>reproduciraj</translation>
+</localization>
+<localization>
+<phrase>pause</phrase>
+<translation>pauziraj</translation>
+</localization>
+<localization>
+<phrase>stop</phrase>
+<translation>zaustavi</translation>
+</localization>
+</LocalizationMap>
+<allow_browser_translation>false</allow_browser_translation>
+<DesignConstants widget_color="#118c44" widget_backgroundimage="" widget_font="Verdana" template="Dark Background">
+<constant>
+<name>borderbackground</name>
+<value>#4f8c68, #4f8c68, 255, 255</value>
+</constant>
+<constant>
+<name>backgroundbackground</name>
+<value>#118c44, #118c44, 255, 255</value>
+</constant>
+<constant>
+<name>backgroundimage</name>
+<value/>
+<kind>BackgroundImage</kind>
+</constant>
+<constant>
+<name>backgroundoutline</name>
+<value>2px, dotted, #ffffff, 127</value>
+</constant>
+<constant>
+<name>titlefont</name>
+<value>Verdana, font-stack, 20</value>
+</constant>
+<constant>
+<name>titlecolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>titlebackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>titleborderbottom</name>
+<value>1px, solid, #dddddd, 255</value>
+</constant>
+<constant>
+<name>drawingstrokecolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>progressbarbackground</name>
+<value>#4f8c68, #4f8c68, 255, 255</value>
+</constant>
+<constant>
+<name>progressbarstrokecolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>letterbuttonfont</name>
+<value>Verdana, font-stack, 40</value>
+</constant>
+<constant>
+<name>letterbuttoncolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>letterbuttonbackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>letterbuttonborderleft</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>letterbuttonborderright</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>letterbuttonbordertop</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>letterbuttonborderbottom</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>letterbuttonborderradius</name>
+<value>0px, 0px, 0px, 0px</value>
+</constant>
+<constant>
+<name>letterbuttonshadow</name>
+<value>0px, 0px, 0px, 0px, #888, 255</value>
+</constant>
+<constant>
+<name>toobadfont</name>
+<value>Verdana, font-stack, bold, small-caps, 99</value>
+</constant>
+<constant>
+<name>toobadcolor</name>
+<value>#ff703b</value>
+</constant>
+<constant>
+<name>welldonefont</name>
+<value>Verdana, font-stack, bold, small-caps, 99</value>
+</constant>
+<constant>
+<name>welldonecolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>wordfont</name>
+<value>Verdana, font-stack, 40</value>
+</constant>
+<constant>
+<name>wordcolor</name>
+<value>#118c44</value>
+</constant>
+<constant>
+<name>wordbackground</name>
+<value>#ffffff, #ffffff, 255, 255</value>
+</constant>
+<constant>
+<name>wordborderleft</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>wordborderright</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>wordbordertop</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>wordborderbottom</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>wordborderradius</name>
+<value>0px, 0px, 0px, 0px</value>
+</constant>
+<constant>
+<name>wordshadow</name>
+<value>0px, 2px, 4px, 1px, #010539, 48</value>
+</constant>
+<constant>
+<name>smileystrokecolor</name>
+<value>#118c44</value>
+</constant>
+<constant>
+<name>smileyfillcolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>scorefont</name>
+<value>Verdana, font-stack, 28</value>
+</constant>
+<constant>
+<name>scorecolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>donefont</name>
+<value>Verdana, font-stack,bold,50</value>
+</constant>
+<constant>
+<name>donecolor</name>
+<value>#7a002a</value>
+</constant>
+<constant>
+<name>donebackground</name>
+<value>#ffffff, #ffffff, 196, 196</value>
+</constant>
+<constant>
+<name>doneborderleft</name>
+<value>0px, none, #808080, 255</value>
+</constant>
+<constant>
+<name>doneborderright</name>
+<value>0px, none, #808080, 255</value>
+</constant>
+<constant>
+<name>donebordertop</name>
+<value>0px, none, #808080, 255</value>
+</constant>
+<constant>
+<name>doneborderbottom</name>
+<value>0px, none, #808080, 255</value>
+</constant>
+<constant>
+<name>doneborderradius</name>
+<value>20px, 20px, 20px, 20px</value>
+</constant>
+<constant>
+<name>doneshadow</name>
+<value>0px, 0px, 0px, 0px, #888, 255</value>
+</constant>
+<constant>
+<name>dialogborderradius</name>
+<value>24px, 24px, 24px, 24px</value>
+</constant>
+<constant>
+<name>dialogshadow</name>
+<value>0px, 2px, 4px, 1px, #010539, 48</value>
+</constant>
+<constant>
+<name>dialogbackground</name>
+<value>#ffffff, #ffffff, 255, 255</value>
+</constant>
+<constant>
+<name>dialogborderleft</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogborderright</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogbordertop</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogborderbottom</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogcontentfont</name>
+<value>Verdana, font-stack, 14</value>
+</constant>
+<constant>
+<name>dialogcontentcolor</name>
+<value>#010539</value>
+</constant>
+<constant>
+<name>dialogwarningbackground</name>
+<value>#ffa500, #ffa500, 255, 255</value>
+</constant>
+<constant>
+<name>dialogwarningcolor</name>
+<value>#950a0a</value>
+</constant>
+<constant>
+<name>dialoglinkfont</name>
+<value>Verdana, font-stack, 14</value>
+</constant>
+<constant>
+<name>dialoglinkcolor</name>
+<value>#0000ff</value>
+</constant>
+<constant>
+<name>dialogtitlefont</name>
+<value>Verdana, font-stack, bold, 18</value>
+</constant>
+<constant>
+<name>dialogtitleborderradius</name>
+<value>0px, 0px, 0px, 0px</value>
+</constant>
+<constant>
+<name>dialogtitleshadow</name>
+<value>0px, 0px, 0px, 0px, #888, 255</value>
+</constant>
+<constant>
+<name>dialogtitlecolor</name>
+<value>#118c44</value>
+</constant>
+<constant>
+<name>dialogtitlebackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>dialogtitleborderleft</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogtitleborderright</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogtitlebordertop</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogtitleborderbottom</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogbuttonfont</name>
+<value>Verdana, font-stack, 16</value>
+</constant>
+<constant>
+<name>dialogbuttonborderradius</name>
+<value>24px, 24px, 24px, 24px</value>
+</constant>
+<constant>
+<name>dialogbuttonshadow</name>
+<value>0px, 0px, 0px, 0px, #888, 255</value>
+</constant>
+<constant>
+<name>dialogbuttoncolor</name>
+<value>#118c44</value>
+</constant>
+<constant>
+<name>dialogbuttonbackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>dialogbuttonborderleft</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>dialogbuttonborderright</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>dialogbuttonbordertop</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>dialogbuttonborderbottom</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>dialogbuttonpadding</name>
+<value>8px, 12px, 8px, 12px</value>
+</constant>
+<constant>
+<name>dialogbuttonoutline</name>
+<value>2px, dotted, #118c44, 127</value>
+</constant>
+<constant>
+<name>dialogrttableborderradius</name>
+<value>0px, 0px, 0px, 0px</value>
+</constant>
+<constant>
+<name>dialogrttableshadow</name>
+<value>0px, 0px, 0px, 0px, #888, 255</value>
+</constant>
+<constant>
+<name>dialogrttablebackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>dialogrttableborderleft</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogrttableborderright</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogrttablebordertop</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogrttableborderbottom</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>dialogrttablecellbackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>dialogrttablecellborderleft</name>
+<value>1px, solid, #000000, 32</value>
+</constant>
+<constant>
+<name>dialogrttablecellborderright</name>
+<value>1px, solid, #000000, 32</value>
+</constant>
+<constant>
+<name>dialogrttablecellbordertop</name>
+<value>1px, solid, #000000, 32</value>
+</constant>
+<constant>
+<name>dialogrttablecellborderbottom</name>
+<value>1px, solid, #000000, 32</value>
+</constant>
+<constant>
+<name>dialogrttablecellpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowfont</name>
+<value>Verdana, font-stack, bold, 16</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowcolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowbackground</name>
+<value>#118c44, #118c44, 255, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowborderleft</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowborderright</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowbordertop</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowborderbottom</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheaderrowpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumnfont</name>
+<value>Verdana, font-stack, bold, 16</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumncolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumnbackground</name>
+<value>#118c44, #118c44, 255, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumnborderleft</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumnborderright</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumnbordertop</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumnborderbottom</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttableheadercolumnpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+<constant>
+<name>dialogrttablefooterfont</name>
+<value>Verdana, font-stack, 14</value>
+</constant>
+<constant>
+<name>dialogrttablefootercolor</name>
+<value>#010539</value>
+</constant>
+<constant>
+<name>dialogrttablefooterbackground</name>
+<value>#a3d9ba, #a3d9ba, 255, 255</value>
+</constant>
+<constant>
+<name>dialogrttablefooterborderleft</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttablefooterborderright</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttablefooterbordertop</name>
+<value>2px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttablefooterborderbottom</name>
+<value>1px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>dialogrttablefooterpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+<constant>
+<name>audio-playerbackground</name>
+<value>#4f8c68, #4f8c68, 255, 255</value>
+</constant>
+<constant>
+<name>audio-playerborderleft</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>audio-playerborderright</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>audio-playerbordertop</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>audio-playerborderbottom</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rth1textfont</name>
+<value>Verdana, font-stack, 40</value>
+</constant>
+<constant>
+<name>rth1texttext-h-align</name>
+<value>left</value>
+</constant>
+<constant>
+<name>rth1linkfont</name>
+<value>Verdana, font-stack, 40</value>
+</constant>
+<constant>
+<name>rth2textfont</name>
+<value>Verdana, font-stack, 28</value>
+</constant>
+<constant>
+<name>rth2texttext-h-align</name>
+<value>left</value>
+</constant>
+<constant>
+<name>rth2linkfont</name>
+<value>Verdana, font-stack, 28</value>
+</constant>
+<constant>
+<name>rth3textfont</name>
+<value>Verdana, font-stack, 24</value>
+</constant>
+<constant>
+<name>rth3texttext-h-align</name>
+<value>left</value>
+</constant>
+<constant>
+<name>rth3linkfont</name>
+<value>Verdana, font-stack, 24</value>
+</constant>
+<constant>
+<name>rttextlinkcolor</name>
+<value>#d0d0d0</value>
+</constant>
+<constant>
+<name>rtquotefont</name>
+<value>Verdana, font-stack, 16</value>
+</constant>
+<constant>
+<name>rtquotetext-h-align</name>
+<value>left</value>
+</constant>
+<constant>
+<name>rtquoteborderleft</name>
+<value>5px, solid, #efefef, 64</value>
+</constant>
+<constant>
+<name>rtquoteborderright</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rtquotebordertop</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rtquoteborderbottom</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rtimageborderleft</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtimageborderright</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtimagebordertop</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtimageborderbottom</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtimageborderradius</name>
+<value>5px, 5px, 5px, 5px</value>
+</constant>
+<constant>
+<name>rtimageshadow</name>
+<value>0px, 2px, 4px, 1px, #010539, 48</value>
+</constant>
+<constant>
+<name>rtwidgetborderleft</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtwidgetborderright</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtwidgetbordertop</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtwidgetborderbottom</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtwidgetborderradius</name>
+<value>5px, 5px, 5px, 5px</value>
+</constant>
+<constant>
+<name>rtwidgetshadow</name>
+<value>0px, 2px, 4px, 1px, #010539, 48</value>
+</constant>
+<constant>
+<name>rtembedborderleft</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtembedborderright</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtembedbordertop</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtembedborderbottom</name>
+<value>5px, solid, #ffffff, 255</value>
+</constant>
+<constant>
+<name>rtembedborderradius</name>
+<value>5px, 5px, 5px, 5px</value>
+</constant>
+<constant>
+<name>rtembedshadow</name>
+<value>0px, 2px, 4px, 1px, #010539, 48</value>
+</constant>
+<constant>
+<name>rtimagecaptionfont</name>
+<value>Verdana, font-stack, italic, 16</value>
+</constant>
+<constant>
+<name>rttableborderradius</name>
+<value>0px, 0px, 0px, 0px</value>
+</constant>
+<constant>
+<name>rttableshadow</name>
+<value>0px, 0px, 0px, 0px, #888, 255</value>
+</constant>
+<constant>
+<name>rttablebackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>rttableborderleft</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rttableborderright</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rttablebordertop</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rttableborderbottom</name>
+<value>0px, solid, #000000, 255</value>
+</constant>
+<constant>
+<name>rttablecellbackground</name>
+<value>#ffffff, #ffffff, 0, 0</value>
+</constant>
+<constant>
+<name>rttablecellborderleft</name>
+<value>1px, solid, #ffffff, 64</value>
+</constant>
+<constant>
+<name>rttablecellborderright</name>
+<value>1px, solid, #ffffff, 64</value>
+</constant>
+<constant>
+<name>rttablecellbordertop</name>
+<value>1px, solid, #ffffff, 64</value>
+</constant>
+<constant>
+<name>rttablecellborderbottom</name>
+<value>1px, solid, #ffffff, 64</value>
+</constant>
+<constant>
+<name>rttablecellpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+<constant>
+<name>rttableheaderrowfont</name>
+<value>Verdana, font-stack, bold, 16</value>
+</constant>
+<constant>
+<name>rttableheaderrowcolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>rttableheaderrowbackground</name>
+<value>#0b5d2d, #0b5d2d, 255, 255</value>
+</constant>
+<constant>
+<name>rttableheaderrowborderleft</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheaderrowborderright</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheaderrowbordertop</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheaderrowborderbottom</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheaderrowpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+<constant>
+<name>rttableheadercolumnfont</name>
+<value>Verdana, font-stack, bold, 16</value>
+</constant>
+<constant>
+<name>rttableheadercolumncolor</name>
+<value>#ffffff</value>
+</constant>
+<constant>
+<name>rttableheadercolumnbackground</name>
+<value>#0b5d2d, #0b5d2d, 255, 255</value>
+</constant>
+<constant>
+<name>rttableheadercolumnborderleft</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheadercolumnborderright</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheadercolumnbordertop</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheadercolumnborderbottom</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttableheadercolumnpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+<constant>
+<name>rttablefooterfont</name>
+<value>Verdana, font-stack, 14</value>
+</constant>
+<constant>
+<name>rttablefootercolor</name>
+<value>#010539</value>
+</constant>
+<constant>
+<name>rttablefooterbackground</name>
+<value>#cfe6d8, #cfe6d8, 255, 255</value>
+</constant>
+<constant>
+<name>rttablefooterborderleft</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttablefooterborderright</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttablefooterbordertop</name>
+<value>2px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttablefooterborderbottom</name>
+<value>1px, solid, #118c44, 255</value>
+</constant>
+<constant>
+<name>rttablefooterpadding</name>
+<value>10px, 10px, 10px, 10px</value>
+</constant>
+</DesignConstants>
+<cover autosize="true"/>
+<play_base_url>https://www.bookwidgets.com</play_base_url>
+<GeneratorVersion>2025-06-13T20:08:02.0385f45af29391f3db9da2f62a2654a1ea8ddd8f</GeneratorVersion>
+</Hangman>
